@@ -44,7 +44,7 @@ Bug reports I've filed that are still open: [pandas](https://github.com/pandas-d
 Lead engineering and releases for social, education and AI products, including [ALine2](https://aline2.com) (web, Android app, API and admin dashboard) and [The Code Munk](https://thecodemunk.in): automated testing, Docker builds, deployment to AWS with health checks and quick rollback.
 
 **Full-Stack Developer (contract), Pawan Technologies** · Oct 2025 – Feb 2026
-Built and deployed client web apps and backends (Next.js, Node.js, PostgreSQL/Prisma), including [Pawan Technologies](https://pawantechnologies.com), [Kaarvera Agro India](https://kaarveragroindia.com) and an improved [DavCreations](https://davcreations.in).
+Built and deployed client web apps and backends (Next.js, Node.js, PostgreSQL/Prisma), including [pawantechnologies.com](https://pawantechnologies.com), [davcreations.in](https://davcreations.in) and [kaarveragroindia.com](https://kaarveragroindia.com).
 
 **Offensive Security Intern, InLighnX Global** · Jun – Nov 2025
 Tested client web apps and APIs for weaknesses and wrote reports on how to fix them.
@@ -52,10 +52,12 @@ Tested client web apps and APIs for weaknesses and wrote reports on how to fix t
 **Ethical Hacking Intern, Internship Studio** · Nov – Dec 2023
 Tested web apps for common attacks and wrote up the findings and fixes.
 
-**Freelance** · since Jun 2024
+**Freelance Full-Stack & Security Engineer, [Navrix](https://software.navrix.tech)** (formerly Shadownik) · since Jun 2024
 Small software and security projects for direct clients: builds, deployments, backups and monitoring.
 
-**Community:** I started [Build For Good](https://buildforgood.world), a young Discord community where people team up on open-source, charity and college projects.
+**Products I'm building:** [SocialxGrowth](https://socialxgrowth.com) (social media management SaaS, waitlist open) and SalexGrowth (B2B sales pipeline SaaS, in development).
+
+**Community:** I started [Build For Good](https://buildforgood.world), a young community where curious, driven people team up on open-source, charity, startup and college projects, and I'm building [social.buildforgood.world](https://social.buildforgood.world) to help people find social-impact projects and log volunteer hours.
 
 ---
 
