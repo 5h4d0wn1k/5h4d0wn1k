@@ -1,12 +1,12 @@
 <div align="center">
 
-# Nikhil Nagpure
+<img src="assets/banner.png" alt="Nikhil Nagpure, Full-Stack Engineer with a security background" width="100%" />
 
-**I build software, test it for security weaknesses, and contribute fixes to open-source projects.**
+**I build full-stack web products, ship them safely to production, and test them for security weaknesses.**
 
-India · Open to relocating · Open to collaborating on open-source and security work
+India · Open to full-time roles (remote or relocation) and freelance projects
 
-[LinkedIn](https://www.linkedin.com/in/nikhilnagpure24/) · [Portfolio](https://cynik-operator.pages.dev) · [Build For Good](https://buildforgood.world) · [Email](mailto:nikhilnagpure203@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nikhilnagpure24/) · [Portfolio](https://cynik-operator.pages.dev) · [Email](mailto:nikhilnagpure203@gmail.com)
 
 </div>
 
@@ -14,7 +14,7 @@ India · Open to relocating · Open to collaborating on open-source and security
 
 ## About me
 
-I'm a software engineer with a security background. I co-founded CuboidSoft, where I lead engineering for web and mobile products. I also run Navrix, my freelance practice, and started Build For Good, a growing community for people who want to build things that help others.
+I'm a full-stack engineer with a cybersecurity degree. I work mostly in TypeScript and Python: Next.js and React on the front, Node.js and PostgreSQL behind, shipped with Docker and GitHub Actions to AWS or a Linux server.
 
 I care about software that is dependable: well tested, released safely, and easy to roll back when something goes wrong. In my spare time I also build with small hardware boards, experimenting with Wi-Fi, Bluetooth and radio signals in a lab setting.
 
@@ -38,19 +38,24 @@ Bug reports I've filed that are still open: [pandas](https://github.com/pandas-d
 
 ---
 
-## What I'm working on
+## Experience
 
-**[CuboidSoft](https://cuboidsoft.in)** · Co-founder and Technical Lead · since Feb 2026
-We build social, education and AI-powered products. I lead engineering and releases: automated testing, safe deployments to AWS, health checks, and quick rollbacks. Products include ALine2, [The Code Munk](https://thecodemunk.in), [CuboidPilot](https://pilot.cuboidsoft.in) and [Cai](https://cai.cuboidsoft.in), an AI assistant for customer support and sales.
+**Technical Lead, [CuboidSoft](https://cuboidsoft.in)** · since Feb 2026
+Lead engineering and releases for social, education and AI products, including [ALine2](https://aline2.com) (web, Android app, API and admin dashboard) and [The Code Munk](https://thecodemunk.in): automated testing, Docker builds, deployment to AWS with health checks and quick rollback.
 
-**[Navrix](https://navrix.tech)** (formerly Shadownik) · Founder · since Jun 2024
-Freelance software and security work for clients, including deployment, backups and monitoring for sites like [DavCreations](https://davcreations.in).
+**Full-Stack Developer (contract), Pawan Technologies** · Oct 2025 – Feb 2026
+Built and deployed client web apps and backends (Next.js, Node.js, PostgreSQL/Prisma), including [Pawan Technologies](https://pawantechnologies.com), [Kaarvera Agro India](https://kaarveragroindia.com) and an improved [DavCreations](https://davcreations.in).
 
-**[Build For Good](https://buildforgood.world)** · Founder · since Oct 2026
-An international Discord community where people form teams and build open-source, charity, startup and college projects. It's still young and growing.
+**Offensive Security Intern, InLighnX Global** · Jun – Nov 2025
+Tested client web apps and APIs for weaknesses and wrote reports on how to fix them.
 
-**[Social Services](https://social.buildforgood.world)** · Founder · since Oct 2026
-An early-stage initiative to help people find social-impact projects and log their volunteer hours. Still taking shape.
+**Ethical Hacking Intern, Internship Studio** · Nov – Dec 2023
+Tested web apps for common attacks and wrote up the findings and fixes.
+
+**Freelance** · since Jun 2024
+Small software and security projects for direct clients: builds, deployments, backups and monitoring.
+
+**Community:** I started [Build For Good](https://buildforgood.world), a young Discord community where people team up on open-source, charity and college projects.
 
 ---
 
@@ -68,14 +73,6 @@ An early-stage initiative to help people find social-impact projects and log the
 | **[esp32-csi-sensing](https://github.com/5h4d0wn1k/esp32-csi-sensing)** | Uses a small Wi-Fi chip to detect movement in a room, with a live view of the signal. |
 
 More are on my [repositories page](https://github.com/5h4d0wn1k?tab=repositories). Everything security-related is built for testing systems you have permission to test.
-
----
-
-## Where I've worked
-
-- **Founding Engineer, Pawan Technologies** (Oct 2025 – Feb 2026): built web apps and backend systems, including [Pawan Technologies](https://pawantechnologies.com), [Kaarvera Agro India](https://kaarveragroindia.com) and an improved [DavCreations](https://davcreations.in).
-- **Offensive Security Intern, InLighnX Global** (Jun – Nov 2025): tested web apps and APIs for weaknesses and wrote reports on how to fix them.
-- **Ethical Hacking Intern, Internship Studio** (Nov – Dec 2023): tested web apps for common attacks and wrote up the findings and fixes.
 
 ---
 
